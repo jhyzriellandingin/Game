@@ -1,0 +1,102 @@
+{
+  "floors": [
+    {
+      "floor": 1,
+      "tier": 0,
+      "pool": [
+        "goblin",
+        "skeleton"
+      ],
+      "boss": "gruk"
+    },
+    {
+      "floor": 2,
+      "tier": 0,
+      "pool": [
+        "goblin",
+        "skeleton"
+      ],
+      "boss": "bone_sentinel"
+    },
+    {
+      "floor": 3,
+      "tier": 0,
+      "pool": [
+        "goblin",
+        "skeleton",
+        "merfish"
+      ],
+      "boss": "tide_matron"
+    },
+    {
+      "floor": 4,
+      "tier": 1,
+      "pool": [
+        "goblin",
+        "skeleton",
+        "merfish"
+      ],
+      "boss": "brask"
+    },
+    {
+      "floor": 5,
+      "tier": 1,
+      "pool": [
+        "hobgoblin",
+        "merfish",
+        "iron_fang_wolf"
+      ],
+      "boss": "alpha_ironfang"
+    },
+    {
+      "floor": 6,
+      "tier": 1,
+      "pool": [
+        "hobgoblin",
+        "merfish",
+        "iron_fang_wolf"
+      ],
+      "boss": "vael"
+    },
+    {
+      "floor": 7,
+      "tier": 2,
+      "pool": [
+        "hobgoblin",
+        "iron_fang_wolf",
+        "dark_grimlin"
+      ],
+      "boss": "drowned_leviathan"
+    },
+    {
+      "floor": 8,
+      "tier": 2,
+      "pool": [
+        "hobgoblin",
+        "iron_fang_wolf",
+        "dark_grimlin"
+      ],
+      "boss": "grimlin_matriarch"
+    },
+    {
+      "floor": 9,
+      "tier": 2,
+      "pool": [
+        "iron_fang_wolf",
+        "dark_grimlin",
+        "hobgoblin"
+      ],
+      "boss": "warg_king_fenrath"
+    },
+    {
+      "floor": 10,
+      "tier": 2,
+      "pool": [
+        "iron_fang_wolf",
+        "dark_grimlin",
+        "hobgoblin"
+      ],
+      "boss": "night_sovereign"
+    }
+  ]
+}

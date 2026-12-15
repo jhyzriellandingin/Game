@@ -1,0 +1,223 @@
+{
+  "roles": {
+    "Warrior": {
+      "mainStat": "STR",
+      "hitDie": 10,
+      "startHp": 18,
+      "hpPerLevel": 6,
+      "stats": {
+        "STR": 15,
+        "DEX": 13,
+        "INT": 8
+      },
+      "weapons": [
+        "sword",
+        "axe"
+      ],
+      "starterWeapon": "rusty_sword",
+      "portrait": "warrior",
+      "blurb": "Sturdy front-line fighter. Strength drives every blow."
+    },
+    "Rogue": {
+      "mainStat": "DEX",
+      "hitDie": 8,
+      "startHp": 17,
+      "hpPerLevel": 5,
+      "stats": {
+        "STR": 13,
+        "DEX": 15,
+        "INT": 8
+      },
+      "weapons": [
+        "dagger",
+        "bow"
+      ],
+      "starterWeapon": "iron_dagger",
+      "portrait": "rogue",
+      "blurb": "Quick and hard to hit. Dexterity raises attack and armor."
+    },
+    "Mage": {
+      "mainStat": "INT",
+      "hitDie": 6,
+      "startHp": 18,
+      "hpPerLevel": 5,
+      "stats": {
+        "STR": 8,
+        "DEX": 13,
+        "INT": 15
+      },
+      "weapons": [
+        "staff",
+        "wand"
+      ],
+      "starterWeapon": "oak_staff",
+      "portrait": "mage",
+      "blurb": "Fragile but precise. Intelligence powers spells that pierce armor."
+    }
+  },
+  "enemies": {
+    "goblin": {
+      "name": "Goblin",
+      "type": "Humanoid",
+      "hp": 8,
+      "die": 4,
+      "acAdj": 0,
+      "atkAdj": 0,
+      "portrait": "goblin",
+      "blurb": "A snarling scrapper with a rusty blade."
+    },
+    "skeleton": {
+      "name": "Skeleton",
+      "type": "Dark",
+      "hp": 10,
+      "die": 4,
+      "acAdj": 0,
+      "atkAdj": 0,
+      "portrait": "skeleton",
+      "blurb": "Bones animated by old magic. Stronger in the dark."
+    },
+    "merfish": {
+      "name": "Merfish",
+      "type": "Aquatic",
+      "hp": 12,
+      "die": 6,
+      "acAdj": 0,
+      "atkAdj": 0,
+      "portrait": "merfish",
+      "blurb": "A scaled lurker from the flooded halls."
+    },
+    "hobgoblin": {
+      "name": "Hobgoblin",
+      "type": "Humanoid",
+      "hp": 16,
+      "die": 6,
+      "acAdj": 1,
+      "atkAdj": 0,
+      "portrait": "hobgoblin",
+      "blurb": "A disciplined, armored brute."
+    },
+    "iron_fang_wolf": {
+      "name": "Iron Fang Wolf",
+      "type": "Beast",
+      "hp": 12,
+      "die": 6,
+      "acAdj": -1,
+      "atkAdj": 1,
+      "portrait": "iron_fang_wolf",
+      "blurb": "Fast and vicious, with teeth like iron."
+    },
+    "dark_grimlin": {
+      "name": "Dark Grimlin",
+      "type": "Dark",
+      "hp": 14,
+      "die": 8,
+      "acAdj": 0,
+      "atkAdj": 0,
+      "portrait": "dark_grimlin",
+      "blurb": "A shadow-born menace that thrives at night."
+    }
+  },
+  "bosses": {
+    "gruk": {
+      "name": "Gruk, the Goblin King",
+      "type": "Humanoid",
+      "floor": 1,
+      "abilities": [
+        "enrage"
+      ],
+      "portrait": "gruk",
+      "blurb": "Rules the first hall with a crooked crown."
+    },
+    "bone_sentinel": {
+      "name": "Bone Sentinel",
+      "type": "Dark",
+      "floor": 2,
+      "abilities": [
+        "regen"
+      ],
+      "portrait": "bone_sentinel",
+      "blurb": "A towering skeleton that knits itself back together."
+    },
+    "tide_matron": {
+      "name": "Tide Matron",
+      "type": "Aquatic",
+      "floor": 3,
+      "abilities": [
+        "poison"
+      ],
+      "portrait": "tide_matron",
+      "blurb": "Mistress of the flooded cistern. Her bite is venomous."
+    },
+    "brask": {
+      "name": "Brask, Hobgoblin Warlord",
+      "type": "Humanoid",
+      "floor": 4,
+      "abilities": [
+        "double"
+      ],
+      "portrait": "brask",
+      "blurb": "A veteran commander who strikes twice when you blink."
+    },
+    "alpha_ironfang": {
+      "name": "Alpha Ironfang",
+      "type": "Beast",
+      "floor": 5,
+      "abilities": [
+        "enrage"
+      ],
+      "portrait": "alpha_ironfang",
+      "blurb": "The pack leader. Wounds only make it angrier."
+    },
+    "vael": {
+      "name": "Vael the Bonecaller",
+      "type": "Dark",
+      "floor": 6,
+      "abilities": [
+        "regen"
+      ],
+      "portrait": "vael",
+      "blurb": "A necromancer who feeds on the dead around her."
+    },
+    "drowned_leviathan": {
+      "name": "Drowned Leviathan",
+      "type": "Aquatic",
+      "floor": 7,
+      "abilities": [
+        "poison"
+      ],
+      "portrait": "drowned_leviathan",
+      "blurb": "Something huge and old, risen from black water."
+    },
+    "grimlin_matriarch": {
+      "name": "Grimlin Matriarch",
+      "type": "Dark",
+      "floor": 8,
+      "abilities": [
+        "double"
+      ],
+      "portrait": "grimlin_matriarch",
+      "blurb": "Mother of the shadows, all claws and speed."
+    },
+    "warg_king_fenrath": {
+      "name": "Warg-King Fenrath",
+      "type": "Beast",
+      "floor": 9,
+      "abilities": [
+        "double"
+      ],
+      "portrait": "warg_king_fenrath",
+      "blurb": "King of wolves. He hunts best after dusk."
+    },
+    "night_sovereign": {
+      "name": "The Night Sovereign",
+      "type": "Dark",
+      "floor": 10,
+      "abilities": [
+        "regen",
+        "enrage"
+      ],
+      "portrait": "night_sovereign",
+      "blurb": "The dungeon's master. Wait for daylight if you can."
+    }
+  }
+}

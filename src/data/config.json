@@ -1,0 +1,54 @@
+{
+  "levelCap": 5,
+  "xpThresholds": [
+    100,
+    300,
+    700,
+    1500
+  ],
+  "levelStatPoints": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "stepsPerPhase": 3,
+  "winHealPercent": 25,
+  "restHealPercent": 50,
+  "restsPerFloor": 2,
+  "bossBaseHp": 20,
+  "enemyHpGrowthPerFloor": 0.1,
+  "bossAcBonus": 2,
+  "enemyAttackBase": 2,
+  "enemyAttackFloorDivisor": 3,
+  "xpPerFloor": 5,
+  "bossXpMultiplier": 3,
+  "goldPerFloor": 3,
+  "bossGoldPerFloor": 10,
+  "potionHealBase": 8,
+  "potionHealPerFloor": 2,
+  "startingPotions": 2,
+  "fleeDc": 10,
+  "gearPrices": [
+    30,
+    120,
+    300
+  ],
+  "attackTypes": {
+    "Normal": {
+      "toHit": 0,
+      "damage": 0,
+      "text": "Standard attack"
+    },
+    "Power": {
+      "toHit": -3,
+      "damage": 2,
+      "text": "-3 to hit, +2 damage"
+    },
+    "Precise": {
+      "toHit": 2,
+      "damage": -1,
+      "text": "+2 to hit, -1 damage"
+    }
+  }
+}
