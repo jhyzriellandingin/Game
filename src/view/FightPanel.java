@@ -118,16 +118,6 @@ public class FightPanel extends JPanel {
         return header;
     }
 
-    private JPanel card(JPanel content) {
-        JPanel box = new JPanel();
-
-        box.setLayout(new BoxLayout(box, BoxLayout.Y_AXIS));
-        box.setBackground(Theme.PANEL);
-        box.setBorder(BorderFactory.createCompoundBorder(Theme.goldBorder(), BorderFactory.createEmptyBorder(12, 12, 12, 12)));
-        box.add(content);
-        return box;
-    }
-
     private void center(Component c) {
         if (c instanceof javax.swing.JComponent) {
             ((javax.swing.JComponent) c).setAlignmentX(Component.CENTER_ALIGNMENT);
