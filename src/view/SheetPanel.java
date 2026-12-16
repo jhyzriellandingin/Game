@@ -5,7 +5,6 @@ import controller.StatCalculator;
 import controller.TimeEffects;
 import java.awt.BorderLayout;
 import java.awt.Dimension;
-import java.awt.FlowLayout;
 import java.awt.GridBagConstraints;
 import java.awt.GridBagLayout;
 import java.awt.GridLayout;
