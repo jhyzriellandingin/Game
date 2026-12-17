@@ -1,0 +1,59 @@
+{
+  "username": "james",
+  "password": "123",
+  "bestFloor": 3,
+  "clears": 0,
+  "character": {
+    "name": "jamee",
+    "role": "Mage",
+    "stats": {
+      "STR": 13,
+      "DEX": 15,
+      "INT": 15
+    },
+    "level": 2,
+    "xp": 180,
+    "gold": 103,
+    "hp": 21,
+    "inventory": [
+      "oak_staff",
+      "leather_armor",
+      "healing_potion",
+      "regen_charm",
+      "healing_potion",
+      "healing_potion"
+    ],
+    "equipped": {
+      "WEAPON": "oak_staff",
+      "ARMOR": "leather_armor",
+      "ACCESSORY": "regen_charm"
+    },
+    "floor": 3,
+    "chamber": 1,
+    "clock": 22,
+    "restsLeft": 2,
+    "shopBought": [],
+    "awaitingNext": false,
+    "elixirActive": false,
+    "poisonTurns": 0,
+    "combat": {
+      "id": "goblin",
+      "name": "Goblin",
+      "type": "Humanoid",
+      "portrait": "goblin",
+      "blurb": "A snarling scrapper with a rusty blade.",
+      "boss": false,
+      "floor": 3,
+      "maxHp": 10,
+      "hp": 1,
+      "die": 4,
+      "ac": 13,
+      "attackBonus": 3,
+      "xpValue": 15,
+      "goldValue": 9,
+      "abilities": [],
+      "weakenTurns": 0,
+      "turnCount": 2
+    }
+  }
+}
