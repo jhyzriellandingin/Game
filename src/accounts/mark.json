@@ -1,0 +1,56 @@
+{
+  "username": "mark",
+  "password": "123",
+  "bestFloor": 1,
+  "clears": 0,
+  "character": {
+    "name": "mark",
+    "role": "Warrior",
+    "stats": {
+      "STR": 15,
+      "DEX": 15,
+      "INT": 15
+    },
+    "level": 1,
+    "xp": 5,
+    "gold": 3,
+    "hp": 18,
+    "inventory": [
+      "rusty_sword",
+      "leather_armor",
+      "healing_potion",
+      "healing_potion"
+    ],
+    "equipped": {
+      "WEAPON": "rusty_sword",
+      "ARMOR": "leather_armor"
+    },
+    "floor": 1,
+    "chamber": 2,
+    "clock": 1,
+    "restsLeft": 2,
+    "shopBought": [],
+    "awaitingNext": false,
+    "elixirActive": false,
+    "poisonTurns": 0,
+    "combat": {
+      "id": "skeleton",
+      "name": "Skeleton",
+      "type": "Dark",
+      "portrait": "skeleton",
+      "blurb": "Bones animated by old magic. Stronger in the dark.",
+      "boss": false,
+      "floor": 1,
+      "maxHp": 10,
+      "hp": 10,
+      "die": 4,
+      "ac": 11,
+      "attackBonus": 2,
+      "xpValue": 5,
+      "goldValue": 3,
+      "abilities": [],
+      "weakenTurns": 0,
+      "turnCount": 1
+    }
+  }
+}
