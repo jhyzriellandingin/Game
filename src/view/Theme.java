@@ -14,17 +14,17 @@ import javax.swing.border.TitledBorder;
  * Dark theme with red and gold highlights, shared by every screen.
  */
 public class Theme {
-    public static final Color BG = new Color(0x14, 0x10, 0x0e);
-    public static final Color PANEL = new Color(0x1f, 0x19, 0x16);
-    public static final Color PANEL_LIGHT = new Color(0x2d, 0x24, 0x1f);
-    public static final Color RED = new Color(0xb0, 0x28, 0x32);
-    public static final Color RED_DARK = new Color(0x6e, 0x16, 0x1e);
-    public static final Color GOLD = new Color(0xe0, 0xae, 0x45);
-    public static final Color GOLD_DARK = new Color(0x8a, 0x6a, 0x26);
-    public static final Color TEXT = new Color(0xee, 0xe3, 0xcc);
-    public static final Color MUTED = new Color(0xa0, 0x94, 0x7e);
-    public static final Color GOOD = new Color(0x62, 0xc0, 0x72);
-    public static final Color BAD = new Color(0xe0, 0x58, 0x58);
+    public static final Color BG = new Color(20, 16, 14);
+    public static final Color PANEL = new Color(31, 25, 22);
+    public static final Color PANEL_LIGHT = new Color(45, 36, 31);
+    public static final Color RED = new Color(176, 40, 50);
+    public static final Color RED_DARK = new Color(110, 22, 30);
+    public static final Color GOLD = new Color(224, 174, 69);
+    public static final Color GOLD_DARK = new Color(138, 106, 38);
+    public static final Color TEXT = new Color(238, 227, 204);
+    public static final Color MUTED = new Color(160, 148, 126);
+    public static final Color GOOD = new Color(98, 192, 114);
+    public static final Color BAD = new Color(224, 88, 88);
 
     public static final Font TITLE = new Font(Font.SERIF, Font.BOLD, 30);
     public static final Font HEADING = new Font(Font.SERIF, Font.BOLD, 19);
